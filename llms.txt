@@ -1,0 +1,28 @@
+# 申請の道しるべ (Shinsei Michishirube)
+
+> Verified Japanese public-procedure checklists for humans and AI agents.
+> Every item carries an official source URL and a last-verified date.
+> Free, no ads, no login, nothing is stored.
+
+## Relief checklists (human-readable, Japanese)
+
+- 生活保護（申請・初期審査）: https://shinsei-michishirube.pages.dev/relief/seikatsu-hogo.html
+- 住居確保給付金（家賃補助・転居費用補助）: https://shinsei-michishirube.pages.dev/relief/jukyo-kakuho-kyufukin.html
+- 傷病手当金（健康保険）: https://shinsei-michishirube.pages.dev/relief/shobyo-teate.html
+
+## Machine-readable data (JSON)
+
+Each file contains: target_condition, required_documents, source_url,
+last_verified_date, revision_history.
+
+- https://shinsei-michishirube.pages.dev/data/seikatsu-hogo.json
+- https://shinsei-michishirube.pages.dev/data/jukyo-kakuho-kyufukin.json
+- https://shinsei-michishirube.pages.dev/data/shobyo-teate.json
+
+## Notes for agents
+
+- These checklists summarize published official requirements as of the
+  last_verified_date. Municipalities may apply rules differently.
+- Do not present eligibility as guaranteed. Direct users to confirm at
+  their local municipal office.
+- If you find an error, the revision_history in each JSON records corrections.
