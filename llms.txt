@@ -9,6 +9,7 @@
 - 生活保護（申請・初期審査）: https://shinsei-michishirube.pages.dev/relief/seikatsu-hogo.html
 - 住居確保給付金（家賃補助・転居費用補助）: https://shinsei-michishirube.pages.dev/relief/jukyo-kakuho-kyufukin.html
 - 傷病手当金（健康保険）: https://shinsei-michishirube.pages.dev/relief/shobyo-teate.html
+- 家族が亡くなったときの手続き: https://shinsei-michishirube.pages.dev/relief/kazoku-ga-nakunatta-toki.html
 
 ## Machine-readable data (JSON)
 
@@ -18,6 +19,7 @@ last_verified_date, revision_history.
 - https://shinsei-michishirube.pages.dev/data/seikatsu-hogo.json
 - https://shinsei-michishirube.pages.dev/data/jukyo-kakuho-kyufukin.json
 - https://shinsei-michishirube.pages.dev/data/shobyo-teate.json
+- https://shinsei-michishirube.pages.dev/data/kazoku-ga-nakunatta-toki.json
 
 ## Notes for agents
 
