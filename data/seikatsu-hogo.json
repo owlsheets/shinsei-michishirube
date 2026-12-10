@@ -1,0 +1,48 @@
+{
+  "id": "seikatsu-hogo",
+  "name": "生活保護（申請・初期審査）",
+  "law": "生活保護法（昭和25年法律第144号）",
+  "window": "現在お住まいの地域を所管する福祉事務所の生活保護担当（福祉事務所未設置の町村では町村役場でも申請手続可）",
+  "target_condition": {
+    "three_questions": [
+      "世帯の収入は、最低生活費に満たない状態ですか",
+      "利用できる資産・能力・他の制度を活用しても、なお生活費が不足しますか（補足性・生活保護法第4条第1項）",
+      "扶養義務者からの実際の援助を加えても、なお不足しますか／援助が見込めない事情を説明できますか（扶養の可否は要否判定に影響しない）"
+    ],
+    "note": "3つの問いによる排他的な整理。個別の要否判定は窓口（実施機関・保険者）が行う。"
+  },
+  "required_documents": [
+    "保護申請書",
+    "収入申告書",
+    "資産申告書",
+    "同意書（自治体により名称・扱いが異なる場合あり）",
+    "通帳の写し",
+    "給与明細書等",
+    "年金・手当の通知書等",
+    "賃貸借契約書／家賃・地代証明書等",
+    "本人確認書類（自治体案内で求められることがある）",
+    "保険証券・車検証・不動産関係書類等（該当する場合）"
+  ],
+  "source_url": [
+    "https://laws.e-gov.go.jp/law/325AC0000000144?occasion_date=20260508",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsuhogopage.html",
+    "https://www.mhlw.go.jp/content/001768162.pdf",
+    "https://www.mhlw.go.jp/content/12201000/000908526.pdf",
+    "https://www.mhlw.go.jp/content/001234766.pdf"
+  ],
+  "last_verified_date": "2026-12-11",
+  "revision_history": [
+    {
+      "date": "2026-12-11",
+      "change": "初版（未公開原稿）"
+    },
+    {
+      "date": "2026-12-11",
+      "change": "窓口説明に平易な補足を追加。生活保護法第4条第2項を逐語確認（一致）"
+    }
+  ],
+  "notes": "様式名・添付範囲・取得日数は自治体により異なる。最低生活費は年齢・性別・世帯構成・所在地域で変わるため一律金額は示さない。書類が揃っていなくても申請はできる。",
+  "disclaimer": "2026-12-11時点の公表資料に基づく要件チェックリスト。支給を約束するものではない。代理申請・代筆・個別の法的判断は行わない。",
+  "privacy": "診断はクライアントサイド完結・保存なし。個人情報は扱わない。"
+}
