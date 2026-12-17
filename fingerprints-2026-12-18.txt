@@ -1,0 +1,24 @@
+申請の道しるべ 記録の指紋（SHA-256）
+記録日時: 2026-12-18 02:30 JST
+公開サイト: https://shinsei-michishirube.pages.dev/
+
+このファイルは、各ファイルのSHA-256ハッシュ（指紋）の一覧です。
+1文字でも変われば指紋は別物になります。対象ファイルを手元に置いて
+sha256sum <ファイル名> を実行し、下の指紋と一致するかで検証できます。
+一致すれば「記録時点の内容と同一」、一致しなければ「その後に変わった」ことが分かります。
+
+7617c71407f68230491c70fc59299bf8bd79aafcd78b38110f2e4e133a2a950f  data/seikatsu-hogo.json（生活保護）
+3eaeb30c5bd31000a6ac640c4eea0f8da75fe0ebf688ef15fb6c4c6c61d1d28b  data/jukyo-kakuho-kyufukin.json（住居確保給付金）
+624fc02e5a719900c1d9fd62d4d60030bfd633b8fb71432d66d862881f9a0da3  data/shobyo-teate.json（傷病手当金）
+e93ae36a9c169a8bdaebffe24f88f43a61ebf7d0afe07c9419761481372371a3  data/kazoku-ga-nakunatta-toki.json（家族が亡くなったとき）
+93b95f00524329f24cbcc6ba1aee838b52153faf93f444d341a19fa622eec685  data/kogaku-ryoyohi.json（高額療養費）
+389bb7da1ea12a856a30cc1c22d985fccbede44a0b5cb1cb04338e74534f6a24  index.html（トップページ）
+57410b5ef813ca5233f5fc3a01102f17d9dbb8e8c886fc7eeed824a8d46225db  changelog.html（訂正履歴）
+113f06e3a84a44993fc58576852b87e02a41850cab551ce37934e478b11b3e77  二本の川 責任追及台帳（サイト外の記録。ファイル自体は公開していません）
+
+正直な限界:
+- 指紋は「後から書き換えていない」ことは証明しますが、内容が真実かどうかは証明しません。
+- 文書自体が消えたら指紋だけでは読めません。控えを複数置くこととセットです。
+- この一覧ファイル自体の存在時刻は、OpenTimestampsの証明ファイル
+  fingerprints-2026-12-18.txt.ots で検証できます（文書の中身は送らず、指紋のみを提出しています）。
+  ビットコインのブロックチェーンへの確定には数時間かかります。

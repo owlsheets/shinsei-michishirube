@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>記録の指紋 — 申請の道しるべ</title>
+<meta name="description" content="申請の道しるべの各ファイルのSHA-256ハッシュ（指紋）と検証方法、OpenTimestampsによる時刻証明。後から書き換えていないことを誰でも確かめられます。">
+<link rel="canonical" href="https://shinsei-michishirube.pages.dev/fingerprint.html">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="申請の道しるべ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="記録の指紋 — 申請の道しるべ">
+<meta property="og:description" content="各ファイルのSHA-256ハッシュと検証方法、OpenTimestampsによる時刻証明。">
+<meta property="og:url" content="https://shinsei-michishirube.pages.dev/fingerprint.html">
+<meta property="og:image" content="https://shinsei-michishirube.pages.dev/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 40em; margin: 3em auto; padding: 0 1em; line-height: 1.8; color: #222; }
+  h1 { font-size: 1.4em; }
+  h2 { font-size: 1.05em; margin-top: 1.8em; }
+  code { font-size: 0.82em; word-break: break-all; }
+  .note { color: #555; font-size: 0.9em; }
+  li { margin-bottom: 0.6em; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #16181d; color: #e6e6e6; }
+    a { color: #9ec1ff; }
+    .note { color: #aaa; }
+  }
+</style>
+</head>
+<body>
+<h1>記録の指紋</h1>
+<p>このサイトの記録が、後からこっそり書き換えられていないことを、言葉ではなく仕組みで示すためのページです。各ファイルの「指紋」（SHA-256ハッシュ）を公開し、その一覧にOpenTimestampsで時刻証明を付けています。1文字でも変われば指紋は別物になるので、書き換えたら合わなくなります。</p>
+<p>記録日時：2026-12-18 02:30 JST</p>
+
+<h2>指紋一覧（SHA-256）</h2>
+<ul>
+  <li>生活保護 <code>data/seikatsu-hogo.json</code><br><code>7617c71407f68230491c70fc59299bf8bd79aafcd78b38110f2e4e133a2a950f</code></li>
+  <li>住居確保給付金 <code>data/jukyo-kakuho-kyufukin.json</code><br><code>3eaeb30c5bd31000a6ac640c4eea0f8da75fe0ebf688ef15fb6c4c6c61d1d28b</code></li>
+  <li>傷病手当金 <code>data/shobyo-teate.json</code><br><code>624fc02e5a719900c1d9fd62d4d60030bfd633b8fb71432d66d862881f9a0da3</code></li>
+  <li>家族が亡くなったとき <code>data/kazoku-ga-nakunatta-toki.json</code><br><code>e93ae36a9c169a8bdaebffe24f88f43a61ebf7d0afe07c9419761481372371a3</code></li>
+  <li>高額療養費 <code>data/kogaku-ryoyohi.json</code><br><code>93b95f00524329f24cbcc6ba1aee838b52153faf93f444d341a19fa622eec685</code></li>
+  <li>トップページ <code>index.html</code><br><code>389bb7da1ea12a856a30cc1c22d985fccbede44a0b5cb1cb04338e74534f6a24</code></li>
+  <li>訂正履歴 <code>changelog.html</code><br><code>57410b5ef813ca5233f5fc3a01102f17d9dbb8e8c886fc7eeed824a8d46225db</code></li>
+  <li>二本の川 責任追及台帳（サイト外の記録。ファイル自体は公開していません）<br><code>113f06e3a84a44993fc58576852b87e02a41850cab551ce37934e478b11b3e77</code></li>
+</ul>
+
+<h2>誰でも検証できる方法</h2>
+<p>対象ファイルを手元に置いて、次を実行し、上の指紋と一致するか見てください。</p>
+<p><code>sha256sum &lt;ファイル名&gt;</code></p>
+<p>一致すれば「記録時点の内容と同一」、一致しなければ「その後に変わった」ことが分かります。訂正や更新をしたときは、<a href="changelog.html">訂正履歴</a>に残した上で、新しい指紋を追記します。古い指紋は消しません。</p>
+
+<h2>時刻証明（OpenTimestamps）</h2>
+<p>指紋の一覧ファイル <a href="fingerprints-2026-12-18.txt">fingerprints-2026-12-18.txt</a> に対して、OpenTimestampsの時刻証明 <a href="fingerprints-2026-12-18.txt.ots">fingerprints-2026-12-18.txt.ots</a> を付けています。文書の中身は送らず、指紋のみを提出しています。ビットコインのブロックチェーンへの確定には数時間かかります。確定後は、証明ファイルを使って「この一覧がこの時刻に存在した」ことを外部で検証できます。</p>
+
+<h2>正直な限界</h2>
+<ul>
+  <li>指紋は「後から書き換えていない」ことは証明しますが、内容が真実かどうかは証明しません。内容の正確さは、出典と最終確認日で示します。</li>
+  <li>文書自体が消えたら、指紋だけでは読めません。控えを複数置くこととセットです。</li>
+  <li>このページ自体の指紋は載せていません（載せると指紋が変わってしまうため）。一覧ファイルと時刻証明が正本です。</li>
+</ul>
+
+<p class="note"><a href="index.html">トップへ戻る</a> ／ <a href="about.html">このサイトについて</a> ／ <a href="changelog.html">訂正履歴</a></p>
+</body>
+</html>
