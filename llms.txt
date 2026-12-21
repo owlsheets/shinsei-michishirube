@@ -13,6 +13,7 @@
 - 家族が亡くなったときの手続き: https://shinsei-michishirube.pages.dev/relief/kazoku-ga-nakunatta-toki.html
 - 高額療養費と限度額適用認定証: https://shinsei-michishirube.pages.dev/relief/kogaku-ryoyohi.html
 - 介護保険の申請: https://shinsei-michishirube.pages.dev/relief/kaigo-hoken-shinsei.html
+- 生活福祉資金貸付: https://shinsei-michishirube.pages.dev/relief/seikatsu-fukushi-shikin.html
 
 ## Machine-readable data (JSON)
 
@@ -25,6 +26,7 @@ last_verified_date, revision_history.
 - https://shinsei-michishirube.pages.dev/data/kazoku-ga-nakunatta-toki.json
 - https://shinsei-michishirube.pages.dev/data/kogaku-ryoyohi.json
 - https://shinsei-michishirube.pages.dev/data/kaigo-hoken-shinsei.json
+- https://shinsei-michishirube.pages.dev/data/seikatsu-fukushi-shikin.json
 
 ## Notes for agents
 
