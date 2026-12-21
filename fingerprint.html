@@ -28,9 +28,12 @@
     a { color: #9ec1ff; }
     .note { color: #aaa; }
   }
+.site-nav{margin:0 0 1.2em}.site-nav a{display:inline-block;padding:.55em .2em;font-size:1.05em;font-weight:700;text-decoration:none}.back-top{margin:2em 0 0}.back-top a{display:inline-block;padding:.55em .2em;font-weight:700}
+@media print{.site-nav,.back-top{display:none}}
 </style>
 </head>
 <body>
+<nav class="site-nav"><a href="index.html">🛤️ 申請の道しるべ</a></nav>
 <h1>記録の指紋</h1>
 <p>このサイトの記録が、後からこっそり書き換えられていないことを、言葉ではなく仕組みで示すためのページです。各ファイルの「指紋」（SHA-256ハッシュ）を公開し、その一覧にOpenTimestampsで時刻証明を付けています。1文字でも変われば指紋は別物になるので、書き換えたら合わなくなります。</p>
 <p>記録日時：2026-12-18 02:30 JST</p>
@@ -53,7 +56,7 @@
 <p>一致すれば「記録時点の内容と同一」、一致しなければ「その後に変わった」ことが分かります。訂正や更新をしたときは、<a href="changelog.html">訂正履歴</a>に残した上で、新しい指紋を追記します。古い指紋は消しません。</p>
 
 <h2>時刻証明（OpenTimestamps）</h2>
-<p>指紋の一覧ファイル <a href="fingerprints-2026-12-18.txt">fingerprints-2026-12-18.txt</a> に対して、OpenTimestampsの時刻証明 <a href="fingerprints-2026-12-18.txt.ots">fingerprints-2026-12-18.txt.ots</a> を付けています。文書の中身は送らず、指紋のみを提出しています。ビットコインのブロックチェーンへの確定には数時間かかります。確定後は、証明ファイルを使って「この一覧がこの時刻に存在した」ことを外部で検証できます。</p>
+<p>指紋の一覧ファイル <a href="fingerprints-2026-12-18.txt">fingerprints-2026-12-18.txt</a> に対して、OpenTimestampsの時刻証明 <a href="fingerprints-2026-12-18.txt.ots">fingerprints-2026-12-18.txt.ots</a> を付けています。文書の中身は送らず、指紋のみを提出しています。ビットコインのブロックチェーンへの確定は完了しています（ブロック980586）。証明ファイルを使って「この一覧がこの時刻に存在した」ことを外部で検証できます。</p>
 
 <h2>正直な限界</h2>
 <ul>
