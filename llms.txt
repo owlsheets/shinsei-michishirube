@@ -60,6 +60,16 @@ last_verified_date, revision_history.
 - https://shinsei-michishirube.pages.dev/data/kaigo-hoken-shinsei.json
 - https://shinsei-michishirube.pages.dev/data/seikatsu-fukushi-shikin.json
 
+## Terms and reuse
+
+- 利用規約・転載ルール (terms, quoting and redistribution rules):
+  https://shinsei-michishirube.pages.dev/terms.html
+  Linking, introducing the URL in consultation settings, printing a
+  checklist to hand to the person, and quoting with attribution
+  (site name + page URL) need no prior contact. Full-text reuse,
+  commercial use, or reuse detached from source and last-verified
+  date requires prior consultation.
+
 ## Notes for agents
 
 - These checklists summarize published official requirements as of the

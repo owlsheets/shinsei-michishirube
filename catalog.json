@@ -12,7 +12,8 @@
     "eligibility_determination": false,
     "notes": "代理申請と個別の該当判定は行いません。資格を保証するものではなく、自治体により運用が異なる場合があります。最終確認は各窓口へ。",
     "llms_txt": "https://shinsei-michishirube.pages.dev/llms.txt",
-    "catalog_json": "https://shinsei-michishirube.pages.dev/catalog.json"
+    "catalog_json": "https://shinsei-michishirube.pages.dev/catalog.json",
+    "terms_url": "https://shinsei-michishirube.pages.dev/terms.html"
   },
   "generated": "2026-12-22",
   "checklists": [
