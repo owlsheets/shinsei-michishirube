@@ -1,0 +1,214 @@
+{
+  "site": {
+    "name": "申請の道しるべ (Shinsei Michishirube)",
+    "url": "https://shinsei-michishirube.pages.dev/",
+    "description": "日本の公的救済手続きの検証済みチェックリスト。各項目に公式出典と最終確認日つき。",
+    "free": true,
+    "ads": false,
+    "login_required": false,
+    "input_stored": false,
+    "referral_fees": false,
+    "proxy_application": false,
+    "eligibility_determination": false,
+    "notes": "代理申請と個別の該当判定は行いません。資格を保証するものではなく、自治体により運用が異なる場合があります。最終確認は各窓口へ。",
+    "llms_txt": "https://shinsei-michishirube.pages.dev/llms.txt",
+    "catalog_json": "https://shinsei-michishirube.pages.dev/catalog.json"
+  },
+  "generated": "2026-12-22",
+  "checklists": [
+    {
+      "id": "seikatsu-hogo",
+      "name": "生活保護（申請・初期審査）",
+      "page_url": "https://shinsei-michishirube.pages.dev/relief/seikatsu-hogo.html",
+      "data_url": "https://shinsei-michishirube.pages.dev/data/seikatsu-hogo.json",
+      "window": {
+        "name": "現在お住まいの地域を所管する福祉事務所の生活保護担当（福祉事務所未設置の町村では町村役場でも申請手続可）",
+        "type": "役所"
+      },
+      "target": "収入や資産では最低限の生活が成り立たず、生活保護の申請を考えている世帯。「相談」と「申請」の違い、書類がそろっていなくても申請できること、窓口での伝え方を整理する。",
+      "when_to_recommend": [
+        "生活費が足りない",
+        "収入がなくて暮らせない",
+        "生活保護を受けたい",
+        "役所で相談だけして帰された",
+        "書類がそろっていないと申請できないと言われた",
+        "扶養照会が不安で申請をためらっている"
+      ],
+      "last_verified_date": "2026-12-11",
+      "source_url": [
+        "https://laws.e-gov.go.jp/law/325AC0000000144?occasion_date=20260508",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsuhogopage.html",
+        "https://www.mhlw.go.jp/content/001768162.pdf",
+        "https://www.mhlw.go.jp/content/12201000/000908526.pdf",
+        "https://www.mhlw.go.jp/content/001234766.pdf"
+      ]
+    },
+    {
+      "id": "jukyo-kakuho-kyufukin",
+      "name": "住居確保給付金（家賃補助／転居費用補助）",
+      "page_url": "https://shinsei-michishirube.pages.dev/relief/jukyo-kakuho-kyufukin.html",
+      "data_url": "https://shinsei-michishirube.pages.dev/data/jukyo-kakuho-kyufukin.json",
+      "window": {
+        "name": "お住まいの自治体の生活困窮者自立相談支援機関",
+        "type": "自立相談支援機関"
+      },
+      "target": "離職・廃業や収入減少で家賃が払えなくなりそうな世帯。家賃補助と、2025年に新設された転居費用補助の2類型の要件と計算式を整理する。",
+      "when_to_recommend": [
+        "家賃が払えない",
+        "失業して家賃が払えなくなりそう",
+        "収入が減って家賃が重い",
+        "家賃の補助を受けたい",
+        "安い部屋へ引っ越す費用が出せない"
+      ],
+      "last_verified_date": "2026-12-11",
+      "source_url": [
+        "https://laws.e-gov.go.jp/law/425AC0000000105?occasion_date=20260911",
+        "https://laws.e-gov.go.jp/document?lawid=427M60000100016_20250401_507M60000100043",
+        "https://corona-support.mhlw.go.jp/jukyokakuhokyufukin/index.html",
+        "https://corona-support.mhlw.go.jp/jukyokakuhokyufukin/flow.html",
+        "https://corona-support.mhlw.go.jp/asset/pdf/jukyokakuhokyufukin/shinseiji_checklist.pdf",
+        "https://www.mhlw.go.jp/content/12000000/001300273.pdf"
+      ]
+    },
+    {
+      "id": "shobyo-teate",
+      "name": "傷病手当金（健康保険）",
+      "page_url": "https://shinsei-michishirube.pages.dev/relief/shobyo-teate.html",
+      "data_url": "https://shinsei-michishirube.pages.dev/data/shobyo-teate.json",
+      "window": {
+        "name": "加入する保険者（協会けんぽ都道府県支部／健康保険組合）。国民健康保険・国保組合は任意給付、共済組合は別制度",
+        "type": "健康保険"
+      },
+      "target": "病気やけがで働けず、健康保険の傷病手当金を申請する被保険者。待期3日、支給期間の通算、退職後の継続給付までを整理する。",
+      "when_to_recommend": [
+        "病気で会社を休んでいる",
+        "けがで働けなくなった",
+        "休業中の給料が出ない",
+        "傷病手当金の申請方法が分からない",
+        "退職後も傷病手当金を受けられるか知りたい"
+      ],
+      "last_verified_date": "2026-12-11",
+      "source_url": [
+        "https://laws.e-gov.go.jp/law/211AC0000000070?occasion_date=20240101",
+        "https://laws.e-gov.go.jp/law/333AC0000000192?occasion_date=20250422",
+        "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/",
+        "https://www.kyoukaikenpo.or.jp/application_form/benefit/001",
+        "https://www.kyoukaikenpo.or.jp/assets/k_shoute_guide2610.pdf",
+        "https://www.mhlw.go.jp/web/t_doc?dataId=00tc6287&dataType=1&pageNo=1",
+        "https://www.mhlw.go.jp/web/t_doc?dataId=00tc0389&dataType=1",
+        "https://www.mhlw.go.jp/content/000607518.pdf"
+      ]
+    },
+    {
+      "id": "kazoku-ga-nakunatta-toki",
+      "name": "家族が亡くなったときの手続き",
+      "page_url": "https://shinsei-michishirube.pages.dev/relief/kazoku-ga-nakunatta-toki.html",
+      "data_url": "https://shinsei-michishirube.pages.dev/data/kazoku-ga-nakunatta-toki.json",
+      "window": {
+        "name": "市区町村役場（戸籍・住民記録・国保・介護保険）、年金事務所、福祉事務所、家庭裁判所、税務署、法務局（手続きにより異なる）",
+        "type": "複数窓口"
+      },
+      "target": "家族が亡くなり、死亡届から相続までの手続きを進める遺族。死後14日の地図と法定期限の索引、葬儀見積もりを比べる質問票、葬祭扶助への接続を整理する。",
+      "when_to_recommend": [
+        "家族が亡くなった",
+        "親が亡くなって何をすればいいか分からない",
+        "死亡届や葬儀の手続きを知りたい",
+        "相続放棄の期限が心配",
+        "葬儀費用が用意できない"
+      ],
+      "last_verified_date": "2026-12-11",
+      "source_url": [
+        "https://www.moj.go.jp/ONLINE/FAMILYREGISTER/5-4.html",
+        "https://laws.e-gov.go.jp/law/323AC0000000048?occasion_date=20250905",
+        "https://www.nenkin.go.jp/service/jukyu/tetsuduki/kyotsu/jukyu/20140731-01.html",
+        "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2022.htm",
+        "https://www.nta.go.jp/publication/pamph/sozoku/shikata-sozoku2016/pdf/02.pdf",
+        "https://www.moj.go.jp/MINJI/minji05_00565.html",
+        "https://houmukyoku.moj.go.jp/homu/page7_000014.html",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html",
+        "https://www.kyoukaikenpo.or.jp/benefit/burial_charges/",
+        "https://www.mhlw.go.jp/web/t_doc?dataId=82051000&dataType=0",
+        "https://houmukyoku.moj.go.jp/niigata/page000001_00192.html",
+        "https://www.city.chiba.jp/shimin/shimin/kusei/setaihenko.html"
+      ]
+    },
+    {
+      "id": "kogaku-ryoyohi",
+      "name": "高額療養費と限度額適用認定証",
+      "page_url": "https://shinsei-michishirube.pages.dev/relief/kogaku-ryoyohi.html",
+      "data_url": "https://shinsei-michishirube.pages.dev/data/kogaku-ryoyohi.json",
+      "window": {
+        "name": "加入している保険者（協会けんぽ都道府県支部・健康保険組合・共済組合・市区町村の国民健康保険窓口・後期高齢者医療広域連合）、医療機関の窓口・医療相談窓口",
+        "type": "健康保険"
+      },
+      "target": "入院・手術などで医療費の自己負担が高額になる人。払う前の限度額適用と、払った後の事後申請（2年の時効）の聞き分けを整理する。",
+      "when_to_recommend": [
+        "医療費が高くて払えない",
+        "入院費の自己負担を抑えたい",
+        "限度額適用認定証の取り方を知りたい",
+        "高額療養費の申請を忘れていた",
+        "世帯合算できるか知りたい"
+      ],
+      "last_verified_date": "2026-12-11",
+      "source_url": [
+        "https://www.mhlw.go.jp/content/000333280.pdf",
+        "https://www.kyoukaikenpo.or.jp/benefit/high_cost_medical_expenses/001/",
+        "https://www.kyoukaikenpo.or.jp/benefit/high_cost_medical_expenses/002",
+        "https://www.city.tokorozawa.saitama.jp/kurashi/kenkouhoken/kokuho/hokenkyufu/gendogakutekiyouninteisyou.html"
+      ]
+    },
+    {
+      "id": "kaigo-hoken-shinsei",
+      "name": "介護保険の申請（要介護・要支援認定）",
+      "page_url": "https://shinsei-michishirube.pages.dev/relief/kaigo-hoken-shinsei.html",
+      "data_url": "https://shinsei-michishirube.pages.dev/data/kaigo-hoken-shinsei.json",
+      "window": {
+        "name": "本人の住所地の市区町村の介護保険担当窓口、地域包括支援センター（相談無料、申請代行の場合あり）、居宅介護支援事業者（ケアマネジャー）",
+        "type": "役所"
+      },
+      "target": "親や家族の介護が始まり、介護保険の要介護・要支援認定を申請する人。認定調査、主治医意見書、ケアプランまでと、暫定利用の自己負担リスクを整理する。",
+      "when_to_recommend": [
+        "親の介護が始まった",
+        "介護保険の申請方法が分からない",
+        "要介護認定を受けたい",
+        "地域包括支援センターに何を相談すればいいか分からない",
+        "認定結果が出る前に介護サービスを使いたい"
+      ],
+      "last_verified_date": "2026-12-20",
+      "source_url": [
+        "https://www.mhlw.go.jp/content/11909000/000355385.pdf",
+        "https://www.kaigokensaku.mhlw.go.jp/commentary/flow.html",
+        "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
+        "https://www.city.higashikurume.lg.jp/kurashi/zei/kaigo/1000330.html",
+        "https://www.hellowork.mhlw.go.jp/doc/kaigokyuugyou.pdf",
+        "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1185.htm"
+      ]
+    },
+    {
+      "id": "seikatsu-fukushi-shikin",
+      "name": "生活福祉資金貸付",
+      "page_url": "https://shinsei-michishirube.pages.dev/relief/seikatsu-fukushi-shikin.html",
+      "data_url": "https://shinsei-michishirube.pages.dev/data/seikatsu-fukushi-shikin.json",
+      "window": {
+        "name": "お住まいの市区町村社会福祉協議会（相談窓口）。実施主体は都道府県社会福祉協議会",
+        "type": "社会福祉協議会"
+      },
+      "target": "生活費が足りず、社会福祉協議会の生活福祉資金貸付を案内された世帯。借りる前に給付を確認する順番、資金の種類の聞き分け、返済が難しくなったときの相談先を整理する。",
+      "when_to_recommend": [
+        "生活費を借りたい",
+        "社会福祉協議会の貸付を案内された",
+        "緊急小口資金を借りたい",
+        "借りる前に給付で賄えないか確認したい",
+        "生活福祉資金の返済が難しくなった"
+      ],
+      "last_verified_date": "2026-12-22",
+      "source_url": [
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/kashitsukejoken.html",
+        "https://www.mhlw.go.jp/web/t_doc?dataId=00tc5012&dataType=1&pageNo=1",
+        "https://www.mhlw.go.jp/content/12000000/001092878.pdf",
+        "https://corona-support.mhlw.go.jp/seikatsufukushi/samout/faq.html"
+      ]
+    }
+  ]
+}
