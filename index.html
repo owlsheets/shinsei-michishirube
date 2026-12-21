@@ -41,10 +41,29 @@
     .card { border-color: #333; }
     .card p, .note { color: #aaa; }
   }
+
+/* GOV.UK型の構造（共通ヘッダー・戻るリンク・大きな文字と余白）— 色と名前は道しるべのもの */
+body{font-size:1.125rem;line-height:1.8}
+h1{font-size:2rem;line-height:1.35;margin:.6em 0 .5em}
+h2{font-size:1.5rem;line-height:1.4}
+h3{font-size:1.2rem}
+p,li{margin-top:.6em;margin-bottom:.6em}
+.site-header{border-bottom:3px solid #0b4fa0;padding:.4em 0 .8em;margin:0 0 1em}
+.site-header .site-name{display:inline-block;padding:.35em .1em;font-size:1.35rem;font-weight:800;text-decoration:none;color:inherit}
+.site-header .site-tag{display:block;font-size:.95rem;color:#555;margin-top:.1em}
+.back-link{margin:0 0 1.2em}
+.back-link a{display:inline-block;padding:.55em .2em;font-weight:700}
+.last-verified{font-size:1rem;color:#444;margin:.4em 0 1.2em}
+a:focus-visible,button:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+img{max-width:100%;height:auto}
+@media (prefers-color-scheme:dark){.site-header{border-color:#7db3f0}.site-header .site-tag,.last-verified{color:#bbb}}
+@media (max-width:640px){body{font-size:1.0625rem;margin:1.2em auto}h1{font-size:1.7rem}h2{font-size:1.35rem}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+@media print{.site-header,.back-link{display:none}}
 </style>
 </head>
 <body>
-<h1>申請の道しるべ</h1>
+<header class="site-header"><a class="site-name" href="./">🛤️ 申請の道しるべ</a><span class="site-tag">無料・広告なし・ログイン不要の手続きチェックリスト</span></header>
+<h1>検証済み手続きチェックリスト</h1>
 <p>役所の手続きで「調べる・迷う・確かめる」を減らすための、検証済みチェックリストです。すべて無料、広告なし、ログイン不要。チェックリストの入力が保存されることはありません。</p>
 
 <div class="cards">

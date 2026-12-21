@@ -48,14 +48,34 @@ a{color:#000;text-decoration:none}
 }
 .site-nav{margin:0 0 1.2em}.site-nav a{display:inline-block;padding:.55em .2em;font-size:1.05em;font-weight:700;text-decoration:none}.back-top{margin:2em 0 0}.back-top a{display:inline-block;padding:.55em .2em;font-weight:700}
 @media print{.site-nav,.back-top{display:none}}
+
+/* GOV.UK型の構造（共通ヘッダー・戻るリンク・大きな文字と余白）— 色と名前は道しるべのもの */
+body{font-size:1.125rem;line-height:1.8}
+h1{font-size:2rem;line-height:1.35;margin:.6em 0 .5em}
+h2{font-size:1.5rem;line-height:1.4}
+h3{font-size:1.2rem}
+p,li{margin-top:.6em;margin-bottom:.6em}
+.site-header{border-bottom:3px solid #0b4fa0;padding:.4em 0 .8em;margin:0 0 1em}
+.site-header .site-name{display:inline-block;padding:.35em .1em;font-size:1.35rem;font-weight:800;text-decoration:none;color:inherit}
+.site-header .site-tag{display:block;font-size:.95rem;color:#555;margin-top:.1em}
+.back-link{margin:0 0 1.2em}
+.back-link a{display:inline-block;padding:.55em .2em;font-weight:700}
+.last-verified{font-size:1rem;color:#444;margin:.4em 0 1.2em}
+a:focus-visible,button:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+img{max-width:100%;height:auto}
+@media (prefers-color-scheme:dark){.site-header{border-color:#7db3f0}.site-header .site-tag,.last-verified{color:#bbb}}
+@media (max-width:640px){body{font-size:1.0625rem;margin:1.2em auto}h1{font-size:1.7rem}h2{font-size:1.35rem}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+@media print{.site-header,.back-link{display:none}}
 </style>
 </head>
 <body>
-<nav class="site-nav"><a href="../index.html">🛤️ 申請の道しるべ</a></nav>
+<header class="site-header"><a class="site-name" href="../index.html">🛤️ 申請の道しるべ</a><span class="site-tag">無料・広告なし・ログイン不要の手続きチェックリスト</span></header>
+<p class="back-link"><a href="../index.html">← 入口（トップ）へ戻る</a></p>
 <button class="print-btn" onclick="window.print()">このチェックリストを印刷する</button>
 <h1>高額療養費と限度額適用認定証 無料チェックリスト</h1>
 <blockquote>2026年12月11日時点の公表資料に基づく手続きチェックリストです。<br>入院や手術で医療費が高額になるとき、窓口で払う金額には「自己負担限度額」という上限があります。ただし、上限を最初から効かせるには、払う前の手続きが要ります。このチェックリストは「払う前」と「払った後」の聞き分けを整理し、保険者と病院窓口で事実を正確に伝えるための準備用です。あなたが該当するかどうかの判定は行いません。所得区分や支給の可否は、加入している保険者（協会けんぽ・健康保険組合・市区町村の国民健康保険・後期高齢者医療制度など）に確認してください。</blockquote>
 <div class="window-box w-hoken"><strong>窓口はここです：</strong>加入している健康保険です（協会けんぽ、健康保険組合、共済組合、国民健康保険は市区町村、後期高齢者医療は広域連合）。限度額適用認定証の申請先は保険者で、提示先は病院の窓口です。</div>
+<p class="last-verified">最終確認日：2026年12月11日（公式資料で確認）</p>
 <h2>まず押さえる3点</h2>
 <ul>
 <li><strong>払う前が本番です</strong>：マイナ保険証で限度額情報を提供することに同意するか、事前に「限度額適用認定証」の交付を受けて提示すれば、窓口の支払いは自己負担限度額までで済みます。認定証は申請した月より前の月にはさかのぼって交付されません。</li>

@@ -15,6 +15,8 @@
 <meta property="og:description" content="各ファイルのSHA-256ハッシュと検証方法、OpenTimestampsによる時刻証明。">
 <meta property="og:url" content="https://shinsei-michishirube.pages.dev/fingerprint.html">
 <meta property="og:image" content="https://shinsei-michishirube.pages.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   body { font-family: system-ui, sans-serif; max-width: 40em; margin: 3em auto; padding: 0 1em; line-height: 1.8; color: #222; }
@@ -30,10 +32,29 @@
   }
 .site-nav{margin:0 0 1.2em}.site-nav a{display:inline-block;padding:.55em .2em;font-size:1.05em;font-weight:700;text-decoration:none}.back-top{margin:2em 0 0}.back-top a{display:inline-block;padding:.55em .2em;font-weight:700}
 @media print{.site-nav,.back-top{display:none}}
+
+/* GOV.UK型の構造（共通ヘッダー・戻るリンク・大きな文字と余白）— 色と名前は道しるべのもの */
+body{font-size:1.125rem;line-height:1.8}
+h1{font-size:2rem;line-height:1.35;margin:.6em 0 .5em}
+h2{font-size:1.5rem;line-height:1.4}
+h3{font-size:1.2rem}
+p,li{margin-top:.6em;margin-bottom:.6em}
+.site-header{border-bottom:3px solid #0b4fa0;padding:.4em 0 .8em;margin:0 0 1em}
+.site-header .site-name{display:inline-block;padding:.35em .1em;font-size:1.35rem;font-weight:800;text-decoration:none;color:inherit}
+.site-header .site-tag{display:block;font-size:.95rem;color:#555;margin-top:.1em}
+.back-link{margin:0 0 1.2em}
+.back-link a{display:inline-block;padding:.55em .2em;font-weight:700}
+.last-verified{font-size:1rem;color:#444;margin:.4em 0 1.2em}
+a:focus-visible,button:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+img{max-width:100%;height:auto}
+@media (prefers-color-scheme:dark){.site-header{border-color:#7db3f0}.site-header .site-tag,.last-verified{color:#bbb}}
+@media (max-width:640px){body{font-size:1.0625rem;margin:1.2em auto}h1{font-size:1.7rem}h2{font-size:1.35rem}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+@media print{.site-header,.back-link{display:none}}
 </style>
 </head>
 <body>
-<nav class="site-nav"><a href="index.html">🛤️ 申請の道しるべ</a></nav>
+<header class="site-header"><a class="site-name" href="index.html">🛤️ 申請の道しるべ</a><span class="site-tag">無料・広告なし・ログイン不要の手続きチェックリスト</span></header>
+<p class="back-link"><a href="index.html">← 入口（トップ）へ戻る</a></p>
 <h1>記録の指紋</h1>
 <p>このサイトの記録が、後からこっそり書き換えられていないことを、言葉ではなく仕組みで示すためのページです。各ファイルの「指紋」（SHA-256ハッシュ）を公開し、その一覧にOpenTimestampsで時刻証明を付けています。1文字でも変われば指紋は別物になるので、書き換えたら合わなくなります。</p>
 <p>記録日時：2026-12-18 02:30 JST</p>

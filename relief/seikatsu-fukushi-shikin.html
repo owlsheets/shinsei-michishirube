@@ -48,15 +48,35 @@ a{color:#000;text-decoration:none}
 }
 .site-nav{margin:0 0 1.2em}.site-nav a{display:inline-block;padding:.55em .2em;font-size:1.05em;font-weight:700;text-decoration:none}.back-top{margin:2em 0 0}.back-top a{display:inline-block;padding:.55em .2em;font-weight:700}
 @media print{.site-nav,.back-top{display:none}}
+
+/* GOV.UK型の構造（共通ヘッダー・戻るリンク・大きな文字と余白）— 色と名前は道しるべのもの */
+body{font-size:1.125rem;line-height:1.8}
+h1{font-size:2rem;line-height:1.35;margin:.6em 0 .5em}
+h2{font-size:1.5rem;line-height:1.4}
+h3{font-size:1.2rem}
+p,li{margin-top:.6em;margin-bottom:.6em}
+.site-header{border-bottom:3px solid #0b4fa0;padding:.4em 0 .8em;margin:0 0 1em}
+.site-header .site-name{display:inline-block;padding:.35em .1em;font-size:1.35rem;font-weight:800;text-decoration:none;color:inherit}
+.site-header .site-tag{display:block;font-size:.95rem;color:#555;margin-top:.1em}
+.back-link{margin:0 0 1.2em}
+.back-link a{display:inline-block;padding:.55em .2em;font-weight:700}
+.last-verified{font-size:1rem;color:#444;margin:.4em 0 1.2em}
+a:focus-visible,button:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+img{max-width:100%;height:auto}
+@media (prefers-color-scheme:dark){.site-header{border-color:#7db3f0}.site-header .site-tag,.last-verified{color:#bbb}}
+@media (max-width:640px){body{font-size:1.0625rem;margin:1.2em auto}h1{font-size:1.7rem}h2{font-size:1.35rem}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+@media print{.site-header,.back-link{display:none}}
 </style>
 </head>
 <body>
-<nav class="site-nav"><a href="../index.html">🛤️ 申請の道しるべ</a></nav>
+<header class="site-header"><a class="site-name" href="../index.html">🛤️ 申請の道しるべ</a><span class="site-tag">無料・広告なし・ログイン不要の手続きチェックリスト</span></header>
+<p class="back-link"><a href="../index.html">← 入口（トップ）へ戻る</a></p>
 <button class="print-btn" onclick="window.print()">このチェックリストを印刷する</button>
 
 <h1>生活福祉資金貸付 無料チェックリスト</h1>
 <blockquote>生活費が足りないとき、社会福祉協議会の貸付を案内されることがあります。これは給付ではなく、返済が前提の借入です。審査では、返せる見込みがあるかも見られます。このチェックリストは、借りる前に給付で賄えるものを確認する順番と、資金の種類の聞き分け、返済までの確認事項を整理するための準備用です。あなたが借りられるかどうかの判定や、代理申請は行いません。貸付の決定は都道府県社会福祉協議会が行います。</blockquote>
 <div class="window-box w-shakyo"><strong>窓口はここです：</strong>お住まいの市区町村社会福祉協議会（社協）です。役所ではありません。貸付の実施主体は都道府県社会福祉協議会です。</div>
+<p class="last-verified">最終確認日：2026年12月22日（公式資料で確認）</p>
 <h2>まず押さえる3点</h2>
 <ul>
 <li><strong>給付が先、借入は後</strong>：生活保護、住居確保給付金、高額療養費など、返さなくてよい制度で賄えるものがないか先に確認してください。他の公的給付を受けている場合、総合支援資金は原則として貸付の対象になりません。</li>
