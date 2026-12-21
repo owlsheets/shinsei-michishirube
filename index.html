@@ -28,6 +28,9 @@
   .cards { display: grid; gap: 0.8em; margin: 1.5em 0; }
   .card { border: 1px solid #ddd; border-radius: 10px; padding: 1em 1.1em; }
   .card a { font-weight: 700; font-size: 1.05em; }
+  .window-tag { display:inline-block; border:1.5px solid #888; border-radius:999px; padding:0.05em 0.7em; font-weight:700; }
+  .wt-yakusho{border-color:#2563eb;background:#eaf1fe;color:#1e3a8a}.wt-shakyo{border-color:#15803d;background:#e9f7ee;color:#14532d}.wt-hoken{border-color:#b45309;background:#fdf3e3;color:#7c2d12}.wt-jiritsu{border-color:#0f766e;background:#e6f5f2;color:#134e4a}.wt-multi{border-color:#6d28d9;background:#f1eafd;color:#4c1d95}.wt-chiiki{border-color:#0e7490;background:#e6f4f8;color:#164e63}
+  @media (prefers-color-scheme: dark){.wt-yakusho{background:#1c2b4a;color:#bfdbfe}.wt-shakyo{background:#17301f;color:#bbf7d0}.wt-hoken{background:#3a2a12;color:#fde68a}.wt-jiritsu{background:#12312d;color:#99f6e4}.wt-multi{background:#2a1f45;color:#ddd6fe}.wt-chiiki{background:#12303a;color:#a5f3fc}}
   .card p { margin: 0.3em 0 0; color: #555; font-size: 0.92em; }
   .note { color: #555; font-size: 0.9em; }
   @media (prefers-color-scheme: dark) {
@@ -46,37 +49,37 @@
   <div class="card">
     <a href="relief/seikatsu-hogo.html">生活保護（申請・初期審査）</a>
     <p>「相談」と「申請」の違い、書類がそろっていなくても申請できること、窓口での伝え方まで。</p>
-    <p>窓口：福祉事務所（市区町村の役所）</p>
+    <p><span class="window-tag wt-yakusho">窓口：福祉事務所（市区町村の役所）</span></p>
   </div>
   <div class="card">
     <a href="relief/jukyo-kakuho-kyufukin.html">住居確保給付金（家賃補助・転居費用補助）</a>
     <p>家賃の補助と、2025年に新設された転居費用の補助。2つの類型の要件と計算式。</p>
-    <p>窓口：自治体の自立相談支援機関</p>
+    <p><span class="window-tag wt-jiritsu">窓口：自治体の自立相談支援機関</span></p>
   </div>
   <div class="card">
     <a href="relief/shobyo-teate.html">傷病手当金（健康保険）</a>
     <p>病気やけがで働けない間の給付。待期3日、支給期間の通算、退職後の継続給付まで。</p>
-    <p>窓口：加入している健康保険（協会けんぽ／健康保険組合）</p>
+    <p><span class="window-tag wt-hoken">窓口：加入している健康保険（協会けんぽ／健康保険組合）</span></p>
   </div>
   <div class="card">
     <a href="relief/kazoku-ga-nakunatta-toki.html">家族が亡くなったときの手続き</a>
     <p>死後14日の地図と法定期限の索引、葬儀見積もりを比べる質問票、葬祭扶助への接続。葬儀社の紹介はしません。</p>
-    <p>窓口：手続きごとに分かれます（役場・年金事務所・法務局など）</p>
+    <p><span class="window-tag wt-multi">窓口：手続きごとに分かれます（役場・年金事務所・法務局など）</span></p>
   </div>
   <div class="card">
     <a href="relief/kogaku-ryoyohi.html">高額療養費と限度額適用認定証</a>
     <p>入院・手術の医療費に上限を効かせる「払う前」の手続きと、払ってしまった後の事後申請（2年の時効）の聞き分け。</p>
-    <p>窓口：加入している健康保険</p>
+    <p><span class="window-tag wt-hoken">窓口：加入している健康保険</span></p>
   </div>
   <div class="card">
     <a href="relief/kaigo-hoken-shinsei.html">介護保険の申請</a>
     <p>要介護・要支援認定の申請から認定調査、ケアプランまで。暫定利用の自己負担リスクと、困りごとメモの型つき。</p>
-    <p>窓口：市区町村の役所／相談は地域包括支援センター</p>
+    <p><span class="window-tag wt-chiiki">窓口：市区町村の役所／相談は地域包括支援センター</span></p>
   </div>
   <div class="card">
     <a href="relief/seikatsu-fukushi-shikin.html">生活福祉資金貸付</a>
     <p>社会福祉協議会の貸付。借りる前に給付を確認する順番と、資金の聞き分け、返済が難しくなったときの相談先まで。</p>
-    <p>窓口：市区町村社会福祉協議会（役所ではありません）</p>
+    <p><span class="window-tag wt-shakyo">窓口：市区町村社会福祉協議会（役所ではありません）</span></p>
   </div>
 </div>
 
